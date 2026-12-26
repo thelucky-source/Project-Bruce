@@ -1,0 +1,15 @@
+Project Bruce - Full TCP Port Scan
+Source: Kali Linux VM
+Target: Ubuntu Server VM (local VMware lab)
+
+Command:
+nmap -sT -p- <SERVER_IP>
+
+Result:
+Host is up (0.0023s latency).
+Not shown: 65534 filtered tcp ports (no-response)
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+
+Nmap done: 1 IP address (1 host up) scanned in 105.67 seconds
