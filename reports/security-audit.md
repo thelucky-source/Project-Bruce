@@ -33,7 +33,7 @@ Command:
 | Open ports | 1 |
 | Filtered ports | 65,534 |
 | Open service | SSH (22/tcp) |
-| Scan duration | 105.67 seconds |
+| Scan duration | 105.92 seconds |
 
 ## 4. Fail2Ban Configuration
 
